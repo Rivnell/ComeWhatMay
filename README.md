@@ -1,5 +1,7 @@
 # 📂 Recruitment & Practice Tasks
 
+![Alt text](images/diagram.png)
+
 This folder is dedicated to storing my solutions to various tasks received during recruitment processes, as well as additional self-assigned exercises.  
 
 The content here is **not related to automated test projects** — instead, it focuses on problem-solving, coding challenges, and other assignments that demonstrate my technical skills and way of thinking.  
